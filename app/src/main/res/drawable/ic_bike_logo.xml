@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Body -->
+    <path
+        android:fillColor="#1A8F3A"
+        android:pathData="M4,17a3,3 0 1,0 6,0a3,3 0 1,0 -6,0zM14,17a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z" />
+
+    <!-- Handle + front -->
+    <path
+        android:fillColor="#1A8F3A"
+        android:pathData="M10,6h4l2,4h-2l-1,-2h-3z" />
+
+    <!-- Seat -->
+    <path
+        android:fillColor="#1A8F3A"
+        android:pathData="M9,8h4v2h-4z" />
+
+    <!-- Back body -->
+    <path
+        android:fillColor="#1A8F3A"
+        android:pathData="M6,14l4,-4h3l2,4z" />
+</vector>
